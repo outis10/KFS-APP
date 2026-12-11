@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Material 3 theme. Replace [seed] with the brand color.
 abstract final class AppTheme {

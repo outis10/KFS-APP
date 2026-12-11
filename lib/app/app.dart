@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:kfs/app/router.dart';
 import 'package:kfs/app/theme.dart';
 import 'package:kfs/l10n/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 class KfsApp extends ConsumerWidget {
   const KfsApp({super.key});

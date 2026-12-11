@@ -1,10 +1,11 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:kfs/app/app.dart';
 import 'package:kfs/core/config/flavor.dart';
 import 'package:kfs/features/app_info/domain/app_info.dart';
+import 'package:kfs/features/app_info/presentation/about_screen.dart';
 import 'package:kfs/features/app_info/presentation/app_info_providers.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../helpers/pump_app.dart';
 
@@ -40,5 +41,11 @@ void main() {
 
     expect(find.text('Acerca de'), findsOneWidget);
     expect(find.text('0.1.0'), findsOneWidget);
+
+    // go_router only uses Material pages (transitions, predictive back) when
+    // it finds its MaterialApp (package:material_ui) above the router.
+    final route = ModalRoute.of(tester.element(find.byType(AboutScreen)))!;
+    expect(route.settings, isA<MaterialPage<void>>());
+    expect(route.transitionDuration, greaterThan(Duration.zero));
   });
 }
