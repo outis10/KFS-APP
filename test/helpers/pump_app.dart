@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -6,6 +5,7 @@ import 'package:kfs/core/config/app_config.dart';
 import 'package:kfs/core/config/flavor.dart';
 import 'package:kfs/core/storage/secure_store.dart';
 import 'package:kfs/l10n/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 const testConfig = AppConfig(
   flavor: Flavor.dev,

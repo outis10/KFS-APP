@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:kfs/app/app.dart';
 import 'package:kfs/core/config/app_config.dart';
 import 'package:kfs/core/config/flavor.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Runs on a device/emulator:
 /// flutter test integration_test --flavor dev --dart-define-from-file=env/dev.json

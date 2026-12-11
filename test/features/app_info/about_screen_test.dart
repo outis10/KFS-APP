@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:kfs/core/config/flavor.dart';
 import 'package:kfs/core/errors/failure.dart';
 import 'package:kfs/features/app_info/domain/app_info.dart';
 import 'package:kfs/features/app_info/presentation/about_screen.dart';
 import 'package:kfs/features/app_info/presentation/app_info_providers.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../helpers/pump_app.dart';
 
